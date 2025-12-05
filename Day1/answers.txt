@@ -1,0 +1,3 @@
+6550 - too low
+7199 - correct
+7825 - too high
